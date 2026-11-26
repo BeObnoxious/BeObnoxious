@@ -3,6 +3,8 @@
 # ⚓︎ $$\color{#7B96B8}\textsf{BE OBNOXIOUS. ALWAYS PREVAIL.}$$
 *«I don't look for trouble. Trouble usually finds me.»*
 
+HI HI HIII!!!🐱
+
 $$\color{#7B96B8}\textsf{≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋}$$
 
 <img width="38" height="36" alt="roblox" src="https://github.com/user-attachments/assets/5c368d0d-da7f-484d-adab-ac4fefc28658" />
@@ -70,13 +72,13 @@ There is no room here for political prejudice or national discrimination. I find
 
 ## $$\color{#7B96B8}\textsf{System Overview (Who The Hell Am I?)}$$
 
-<p>Cheers. I'm <b>BeObnoxious</b> (Obnox). I'm not here to please everyone, but I always <b>prevail</b>.</p>
+<p>Cheers. I'm <b>BeObnoxious</b> (Obnox). I'm not here to please everyone, but I always <b>yap yap</b>.</p>
 
 <ul>
-  <li><b>Vibe:</b> Old-school Madness Combat animator, target-driven achievement hunter, and a massive audio enthusiast with absolute pitch (not bragging, just how my brain is wired).</li>
-  <li><b>Art:</b> I do digital art using <b>Krita</b> directly on my pen display monitor. I love drawing and creating high-quality content.</li>
+  <li><b>Vibe:</b> PAST Old-school Madness Combat animator, PAST target-driven achievement hunter, and a massive audio enthusiast with absolute pitch (not bragging, just how my brain is wired).</li>
+  <li><b>Art:</b> I do digital art using <b>Krita</b> directly on my pen display monitor. I love drawing and creating high-quality content. MAYBE</li>
   <li><b>Loc:</b> United Kingdom / Modern British format.</li>
-  <li><b>Status:</b> Often AFK, but feel free to reach out. You'll be absolutely lucky if I'm not AFK, so take your shot. </font></b></a>.</li>
+  <li><b>Status:</b> Often AFK, but feel free to reach out. You'll be absolutely lucky if I'm not AFK, so take your shot (please). </font></b></a>.</li>
 </ul>
 
 ---
@@ -85,7 +87,7 @@ There is no room here for political prejudice or national discrimination. I find
 
 ## $$\color{#7B96B8}\textsf{Pony Town Rules and Boundaries}$$
 
-*   **Whisper to Interact:** Preferred method of contact.
+*   **Whisper to Interact:** Preferred method of contact
 *   **Skin Protection:** Do not copy my designs. I value originality.
 *   **Skin Creation:** I really love making detailed Pony Town skins and custom designs, though I admit I can be quite lazy when it comes to actually sitting down and building them.
 *   **Interaction:** Cuddles or social interactions are vibe-dependent.
@@ -164,7 +166,7 @@ I grew up on pure Newgrounds gold and high-tier electronic violence. Current hea
 <summary> Click to view</summary>
 
 
-• Forum Crybabies & Non-Canon Pushers: If you spend your days on discussion boards losing your mind over character designs (like throwing massive tantrums because Tom isn't drawn black or white, and aggressively whining about it) — please, jog on. To be clear: it’s absolutely not about prejudice. My stance is rooted in deep respect for the creators' original intent and the authentic 2-Tone ska culture that shaped the character. I stand firmly with the canon established by the authors, and I have zero tolerance for people who disregard the creators' choices just to force their own headcanons down everyone's throats. Keep your toxic fandom drama away from my zone.
+• Forum Crybabies & Non-Canon Pushers: SORRY, BUT If you spend your days on discussion boards losing your mind over character designs (like throwing massive tantrums because Tom isn't drawn black or white, and aggressively whining about it) — please, jog on. To be clear: it’s absolutely not about prejudice. My stance is rooted in deep respect for the creators' original intent and the authentic 2-Tone ska culture that shaped the character. I stand firmly with the canon established by the authors, and I have zero tolerance for people who disregard the creators' choices just to force their own headcanons down everyone's throats. Keep your toxic fandom drama away from my zone.
 
 • Forced AU Policemen: People who force specific AU templates onto everyone and breed toxic fandom drama. Keep your broken logic away from my zone.
 
@@ -183,7 +185,7 @@ Despite the branding, **I am open to chatting and meeting like-minded individual
 *   **Activity Boost:** → **Drop a comment on my Steam profile! I always respond with mutual feedback and nice words to boost your page.**
 
 ```diff
-+ [ ████████████████████████ ] 100% OBNOXIOUS AND PREVAILING
++ [ ████████████████████████ ] 100% OBNOXIOUS not really
 ```
 
 <br>
