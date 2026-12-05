@@ -3,8 +3,6 @@
 # ⚓︎ $$\color{#7B96B8}\textsf{BE OBNOXIOUS. ALWAYS PREVAIL.}$$
 *«I don't look for trouble. Trouble usually finds me.»*
 
-HI HI HIII!!!🐱
-
 $$\color{#7B96B8}\textsf{≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋}$$
 
 <img width="38" height="36" alt="roblox" src="https://github.com/user-attachments/assets/5c368d0d-da7f-484d-adab-ac4fefc28658" />
@@ -75,10 +73,10 @@ There is no room here for political prejudice or national discrimination. I find
 <p>Cheers. I'm <b>BeObnoxious</b> (Obnox). I'm not here to please everyone, but I always <b>yap yap</b>.</p>
 
 <ul>
-  <li><b>Vibe:</b> PAST Old-school Madness Combat animator, PAST target-driven achievement hunter, and a massive audio enthusiast with absolute pitch (not bragging, just how my brain is wired).</li>
-  <li><b>Art:</b> I do digital art using <b>Krita</b> directly on my pen display monitor. I love drawing and creating high-quality content. MAYBE</li>
+  <li><b>Vibe:</b> Massive audio enthusiast with absolute pitch (not bragging, just how my brain is wired).</li>
+  <li><b>Art:</b> I do digital art. </li>
   <li><b>Loc:</b> United Kingdom / Modern British format.</li>
-  <li><b>Status:</b> Often AFK, but feel free to reach out. You'll be absolutely lucky if I'm not AFK, so take your shot (please). </font></b></a>.</li>
+  <li><b>Status:</b> Often AFK, but feel free to reach out! </font></b></a>.</li>
 </ul>
 
 ---
@@ -90,7 +88,7 @@ There is no room here for political prejudice or national discrimination. I find
 *   **Whisper to Interact:** Preferred method of contact
 *   **Skin Protection:** Do not copy my designs. I value originality.
 *   **Skin Creation:** I really love making detailed Pony Town skins and custom designs, though I admit I can be quite lazy when it comes to actually sitting down and building them.
-*   **Interaction:** Cuddles or social interactions are vibe-dependent.
+*   **Interaction:** Cuddles or social interactions are vibe-dependent
 
 ---
 
