@@ -90,7 +90,7 @@ There is no room here for political prejudice or national discrimination. I find
 
 <div id="the-bitter-half"></div>
 
-## $$\color{#7B96B8}\textsf{\textbf{My pookie}}$$
+## $$\color{#7B96B8}\textsf{\textbf{My pookie ⚞^. .^⚟}}$$
 
 <table>
 <tr>
