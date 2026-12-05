@@ -94,7 +94,7 @@ There is no room here for political prejudice or national discrimination. I find
 
 <table>
 <tr>
-<td bgcolor="#1f232a" style="border-left: 4px solid #7B96B8; padding: 15px; width: 100%;">Connected to: <a href="https://github.com/OlegOrHazar"><code style="color: #FF6961; background-color: #261b1e; border: 1px solid #FF6961; padding: 2px 6px;">4Inevitable</code></a>
+<td bgcolor="#1f232a" style="border-left: 4px solid #7B96B8; padding: 15px; width: 100%;">Connected to: <a href="https://github.com/4Inevitable"><code style="color: #FF6961; background-color: #261b1e; border: 1px solid #FF6961; padding: 2px 6px;">4Inevitable</code></a>
 <br><br>
 <i>$$\color{#FF6961}\textsf{"Of course, you were completely lost without me."}$$</i>
 </td>
